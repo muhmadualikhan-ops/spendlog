@@ -14,3 +14,4 @@
 - 2026-11-26 09:28 — Improve loading state copy
 - 2026-11-26 15:42 — Record a follow-up in the notes
 - 2026-11-26 17:12 — Clarify the error text
+- 2026-11-30 10:09 — Tighten validation messages
