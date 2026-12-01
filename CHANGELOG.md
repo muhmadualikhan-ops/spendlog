@@ -16,3 +16,4 @@
 - 2026-11-26 17:12 — Clarify the error text
 - 2026-11-30 10:09 — Tighten validation messages
 - 2026-11-30 13:15 — Note today's progress
+- 2026-12-01 17:38 — Tighten validation messages
