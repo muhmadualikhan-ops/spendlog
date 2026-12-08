@@ -17,3 +17,4 @@
 - 2026-11-30 10:09 — Tighten validation messages
 - 2026-11-30 13:15 — Note today's progress
 - 2026-12-01 17:38 — Tighten validation messages
+- 2026-12-08 10:15 — Adjust spacing in the layout
