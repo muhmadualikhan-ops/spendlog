@@ -20,3 +20,4 @@
 - 2026-12-08 10:15 — Adjust spacing in the layout
 - 2026-12-08 15:31 — Review the latest screen changes
 - 2026-12-09 10:09 — Simplify the header wording
+- 2026-12-09 14:39 — Update settings descriptions
