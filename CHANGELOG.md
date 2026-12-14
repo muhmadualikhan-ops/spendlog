@@ -21,3 +21,4 @@
 - 2026-12-08 15:31 — Review the latest screen changes
 - 2026-12-09 10:09 — Simplify the header wording
 - 2026-12-09 14:39 — Update settings descriptions
+- 2026-12-14 10:40 — Align card padding
