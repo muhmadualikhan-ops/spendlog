@@ -25,3 +25,4 @@
 - 2026-12-14 15:17 — Clean up unused styles
 - 2026-12-14 17:13 — Fix a small layout overlap
 - 2026-12-15 14:46 — Refresh the dashboard notes
+- 2026-12-17 10:20 — Refine the main screen copy
